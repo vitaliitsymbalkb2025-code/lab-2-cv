@@ -1,7 +1,12 @@
 function Profile() {
   return (
-    <section aria-labelledby="profile-title">
-      <h2 id="profile-title">Профіль</h2>
+    <section
+      aria-labelledby="profile-title"
+      className="rounded border border-gray-300 bg-white p-5 hover:border-slate-500 md:col-span-2"
+    >
+      <h2 id="profile-title" className="mb-3 border-b border-gray-300 pb-1 text-xl font-semibold text-slate-700">
+        Профіль
+      </h2>
       <p>
         Мотивований студент напрямку «Кібербезпека» з досвідом розробки
         програмного забезпечення та адміністрування Linux. Прагну

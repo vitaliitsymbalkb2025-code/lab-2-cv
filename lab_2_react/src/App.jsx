@@ -7,9 +7,9 @@ import Skills from './components/Skills';
 
 function App() {
   return (
-    <div className="page">
+    <div className="min-h-screen bg-gray-100 font-sans text-gray-800">
       <Header />
-      <main>
+      <main className="mx-auto my-6 grid max-w-4xl gap-4 px-3 md:grid-cols-2">
         <Profile />
         <Experience />
         <Education />

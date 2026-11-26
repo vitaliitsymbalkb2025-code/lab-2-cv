@@ -1,10 +1,15 @@
 function Education() {
   return (
-    <section aria-labelledby="education-title">
-      <h2 id="education-title">Освіта</h2>
+    <section
+      aria-labelledby="education-title"
+      className="rounded border border-gray-300 bg-white p-5 hover:border-slate-500"
+    >
+      <h2 id="education-title" className="mb-3 border-b border-gray-300 pb-1 text-xl font-semibold text-slate-700">
+        Освіта
+      </h2>
       <article>
-        <h3>Національний університет «Львівська політехніка»</h3>
-        <p>Спеціальність «Кібербезпека».</p>
+        <h3 className="font-bold">Національний університет «Львівська політехніка»</h3>
+        <p className="mt-1">Спеціальність «Кібербезпека».</p>
       </article>
     </section>
   );
