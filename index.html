@@ -16,6 +16,7 @@
   </head>
   <body>
     <header class="site-header">
+      <button id="theme-toggle" class="theme-toggle" type="button" aria-label="Перемкнути тему">🌙 Нічна тема</button>
       <h1>Цимбал Віталій Юрійович</h1>
       <!-- inline: вбудований стиль прямо в атрибуті тегу -->
       <p class="role" style="font-style: italic;">DevSecOps Engineer</p>
@@ -94,10 +95,45 @@
           </div>
         </div>
       </section>
+
+      <section id="reviews" class="card" aria-labelledby="reviews-title">
+        <h2 id="reviews-title">Відгуки роботодавців</h2>
+        <p id="reviews-status">Завантаження відгуків…</p>
+        <div id="reviews-list" class="reviews-list"></div>
+      </section>
     </main>
+
+    <!-- модальне вікно зворотного зв'язку (з'являється через 1 хвилину) -->
+    <div id="contact-modal" class="modal-overlay" hidden>
+      <div class="modal" role="dialog" aria-modal="true" aria-labelledby="contact-title">
+        <button id="modal-close" class="modal-close" type="button" aria-label="Закрити">&times;</button>
+        <h2 id="contact-title">Зворотний зв'язок</h2>
+        <form class="contact-form" action="https://formspree.io/f/mppdkgyw" method="POST">
+          <label>Ім'я
+            <input type="text" name="name" required>
+          </label>
+          <label>Email
+            <input type="email" name="email" required>
+          </label>
+          <label>Номер телефону
+            <input type="tel" name="phone" placeholder="+380..." required>
+          </label>
+          <label>Повідомлення
+            <textarea name="message" rows="4" required></textarea>
+          </label>
+          <button type="submit">Надіслати</button>
+        </form>
+      </div>
+    </div>
 
     <footer class="site-footer">
       <p>&copy; 2026 Цимбал Віталій Юрійович</p>
+      <div class="system-info">
+        <h3>Інформація з localStorage</h3>
+        <ul id="storage-info"></ul>
+      </div>
     </footer>
+
+    <script src="script.js"></script>
   </body>
 </html>

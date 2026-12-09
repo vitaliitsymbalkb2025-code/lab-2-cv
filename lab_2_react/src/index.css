@@ -1,1 +1,4 @@
 @import "tailwindcss";
+
+/* темна тема вмикається класом .dark на кореневому елементі */
+@custom-variant dark (&:where(.dark, .dark *));

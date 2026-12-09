@@ -21,9 +21,9 @@ function Skills() {
   return (
     <section
       aria-labelledby="skills-title"
-      className="rounded border border-gray-300 bg-white p-5 hover:border-slate-500 md:col-span-2"
+      className="rounded border border-gray-300 bg-white p-5 hover:border-slate-500 md:col-span-2 dark:border-gray-700 dark:bg-gray-800"
     >
-      <h2 id="skills-title" className="mb-3 border-b border-gray-300 pb-1 text-xl font-semibold text-slate-700">
+      <h2 id="skills-title" className="mb-3 border-b border-gray-300 pb-1 text-xl font-semibold text-slate-700 dark:border-gray-600 dark:text-gray-100">
         Навички
       </h2>
       <div className="grid gap-x-6 gap-y-4 sm:grid-cols-2">

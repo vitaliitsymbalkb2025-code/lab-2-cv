@@ -1,6 +1,14 @@
-function Header() {
+function Header({ theme, onToggleTheme }) {
   return (
-    <header className="bg-slate-700 px-4 py-7 text-center text-white">
+    <header className="relative bg-slate-700 px-4 py-7 text-center text-white dark:bg-gray-950">
+      <button
+        type="button"
+        onClick={onToggleTheme}
+        aria-label="Перемкнути тему"
+        className="mb-3 rounded border border-gray-300 bg-white px-3 py-1 text-sm text-slate-700 hover:bg-gray-100 sm:absolute sm:top-3 sm:right-3 sm:mb-0 dark:border-gray-600 dark:bg-gray-800 dark:text-gray-200 dark:hover:bg-gray-700"
+      >
+        {theme === 'dark' ? '☀️ Денна тема' : '🌙 Нічна тема'}
+      </button>
       <h1 className="mb-1 text-2xl font-bold md:text-3xl">Цимбал Віталій Юрійович</h1>
       <p className="text-lg italic text-gray-200">DevSecOps Engineer</p>
       <address className="mt-3 flex flex-col items-center gap-1 text-sm not-italic text-gray-300 sm:flex-row sm:justify-center sm:gap-5">
